@@ -1,0 +1,7 @@
+2026-02-27 15:15:10,851 - INFO - Job start timestamp: 2026-02-27 15:15:10
+2026-02-27 15:15:10,859 - INFO - Config loaded + validated (seed=42, window=5, version=v1)
+2026-02-27 15:15:10,900 - INFO - Rows loaded: 10000
+2026-02-27 15:15:10,900 - INFO - Processing step: Computing rolling mean
+2026-02-27 15:15:10,913 - INFO - Processing step: Generating signal
+2026-02-27 15:15:10,914 - INFO - Metrics summary: {"version": "v1", "rows_processed": 10000, "metric": "signal_rate", "value": 0.4989, "latency_ms": 63, "seed": 42, "status": "success"}
+2026-02-27 15:15:10,914 - INFO - Job end + status: success
